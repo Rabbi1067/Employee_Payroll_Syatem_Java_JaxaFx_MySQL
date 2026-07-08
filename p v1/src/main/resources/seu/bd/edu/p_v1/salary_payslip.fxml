@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="700.0" prefWidth="1200.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="seu.bd.edu.p_v1.SalaryPayslipController">
+    <children>
+
+        <Label layoutX="35.0" layoutY="38.0" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="Salary &amp; Payslip" />
+
+        <AnchorPane layoutX="35.0" layoutY="79.0" prefHeight="150.0" prefWidth="1130.0" style="-fx-background-color: #f4f6f8; -fx-border-color: #dcdcdc;">
+            <children>
+
+                <Label layoutX="20.0" layoutY="15.0" style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="Current Month" />
+
+                <Label layoutX="20.0" layoutY="55.0" text="Month:" />
+                <Label fx:id="currentMonthLabel" layoutX="150.0" layoutY="55.0" style="-fx-font-weight: bold;" text="—" />
+
+                <Label layoutX="450.0" layoutY="55.0" text="Basic Salary:" />
+                <Label fx:id="basicSalaryLabel" layoutX="580.0" layoutY="55.0" style="-fx-font-weight: bold;" text="—" />
+
+                <Label layoutX="20.0" layoutY="100.0" text="Status:" />
+                <Label fx:id="statusLabel" layoutX="150.0" layoutY="100.0" style="-fx-font-weight: bold; -fx-text-fill: #f39c12;" text="⏳ Pending" />
+
+                <Label layoutX="450.0" layoutY="100.0" style="-fx-font-weight: bold;" text="Net Salary:" />
+                <Label fx:id="netSalaryLabel" layoutX="580.0" layoutY="100.0" style="-fx-font-weight: bold; -fx-text-fill: #27ae60; -fx-font-size: 15px;" text="—" />
+
+            </children>
+        </AnchorPane>
+
+        <Label layoutX="36.0" layoutY="285.0" style="-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="Last 5 Months Payslip History" />
+
+        <TableView fx:id="payslipHistoryTable" layoutX="35.0" layoutY="320.0" prefHeight="330.0" prefWidth="1130.0">
+            <columns>
+                <TableColumn fx:id="colMonth" prefWidth="231.0" text="Month" />
+                <TableColumn fx:id="colBasic" prefWidth="209.0" text="Basic Salary" />
+                <TableColumn fx:id="colNet" prefWidth="231.0" text="Net Salary" />
+                <TableColumn fx:id="colStatus" prefWidth="253.0" text="Status" />
+                <TableColumn fx:id="colOut" prefWidth="201.0" text="Cashout" />
+            </columns>
+        </TableView>
+      <Button layoutX="1055.0" layoutY="26.0" mnemonicParsing="false" onAction="#Back" prefWidth="110.0" style="-fx-background-color: #f39c12; -fx-text-fill: white; -fx-font-weight: bold;" text="Back" />
+
+    </children>
+</AnchorPane>

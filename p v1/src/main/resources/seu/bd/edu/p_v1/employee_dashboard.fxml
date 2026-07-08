@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="700.0" prefWidth="1200.0" style="-fx-background-color: #f0f2f5;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="seu.bd.edu.p_v1.EmployeeDashboardController">
+    <children>
+
+        <AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="700.0" prefWidth="220.0" style="-fx-background-color: #2c3e50;">
+            <children>
+                <Label layoutX="80.0" layoutY="25.0" text="👤">
+                    <font>
+                        <Font size="60.0" />
+                    </font>
+                </Label>
+                <Label layoutX="65.0" layoutY="100.0" text="Welcome Back!" textFill="white">
+                    <font>
+                        <Font name="System Bold" size="14.0" />
+                    </font>
+                </Label>
+                <Button layoutX="55.0" layoutY="130.0" mnemonicParsing="false" onAction="#employeeProfileEvent" prefHeight="30.0" prefWidth="110.0" style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-weight: bold;" text="Profile" />
+
+                <Button fx:id="dashboardButton" layoutX="20.0" layoutY="190.0" mnemonicParsing="false" onAction="#handleDashboard" prefHeight="40.0" prefWidth="180.0" style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-weight: bold;" text="🏠 Dashboard" />
+                <Button fx:id="salaryButton" layoutX="20.0" layoutY="240.0" mnemonicParsing="false" onAction="#handleSalaryPayslip" prefHeight="40.0" prefWidth="180.0" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold;" text="💵 Salary &amp; Payslip" />
+
+                <Button layoutX="20.0" layoutY="640.0" mnemonicParsing="false" onAction="#logoutEvent" prefHeight="35.0" prefWidth="180.0" style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-weight: bold;" text="Logout" />
+            </children>
+        </AnchorPane>
+
+        <AnchorPane layoutX="240.0" layoutY="20.0" prefHeight="60.0" prefWidth="940.0" style="-fx-background-color: white;">
+            <children>
+                <Label fx:id="pageTitle" layoutX="15.0" layoutY="18.0" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="Employee Dashboard" />
+                <Label fx:id="dateLabel" layoutX="800.0" layoutY="22.0" text="07 Oct 2025">
+                    <font>
+                        <Font size="13.0" />
+                    </font>
+                </Label>
+                <Label layoutX="890.0" layoutY="18.0" style="-fx-font-size: 18px;" text="🔔" />
+            </children>
+        </AnchorPane>
+
+        <AnchorPane layoutX="243.0" layoutY="95.0" prefHeight="100.0" prefWidth="449.0" style="-fx-background-color: #27ae60; -fx-background-radius: 8;">
+            <children>
+                <Label fx:id="designationValue" layoutX="193.0" layoutY="23.0" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: white;" text="—" />
+                <Label layoutX="193.0" layoutY="61.0" style="-fx-text-fill: white; -fx-font-size: 12px;" text="Designation" />
+            </children>
+        </AnchorPane>
+
+        <AnchorPane layoutX="731.0" layoutY="95.0" prefHeight="100.0" prefWidth="449.0" style="-fx-background-color: #f39c12; -fx-background-radius: 8;">
+            <children>
+                <Label fx:id="basicSalaryValue" layoutX="194.0" layoutY="31.0" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: white;" text="৳0.00" />
+                <Label layoutX="194.0" layoutY="69.0" style="-fx-text-fill: white; -fx-font-size: 12px;" text="Basic Salary" />
+            </children>
+        </AnchorPane>
+
+        <AnchorPane layoutX="240.0" layoutY="215.0" prefHeight="260.0" prefWidth="940.0" style="-fx-background-color: white; -fx-border-color: #dcdcdc;">
+            <children>
+                <Label layoutX="15.0" layoutY="15.0" style="-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="Personal Information" />
+
+                <Label layoutX="20.0" layoutY="65.0" text="Employee ID:" />
+                <Label fx:id="empIdValue" layoutX="160.0" layoutY="65.0" style="-fx-font-weight: bold;" text="—" />
+
+                <Label layoutX="480.0" layoutY="65.0" text="Name:" />
+                <Label fx:id="nameValue" layoutX="570.0" layoutY="65.0" style="-fx-font-weight: bold;" text="—" />
+
+                <Label layoutX="20.0" layoutY="115.0" text="Phone:" />
+                <Label fx:id="phoneValue" layoutX="160.0" layoutY="115.0" style="-fx-font-weight: bold;" text="—" />
+
+                <Label layoutX="480.0" layoutY="115.0" text="Email:" />
+                <Label fx:id="emailValue" layoutX="570.0" layoutY="115.0" style="-fx-font-weight: bold;" text="—" />
+
+                <Label layoutX="20.0" layoutY="165.0" text="Address:" />
+                <Label fx:id="addressValue" layoutX="160.0" layoutY="165.0" style="-fx-font-weight: bold;" text="—" />
+
+            </children>
+        </AnchorPane>
+
+    </children>
+</AnchorPane>

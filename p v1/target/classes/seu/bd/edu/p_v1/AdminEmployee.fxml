@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="700.0" prefWidth="1200.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="seu.bd.edu.p_v1.EmployeeController">
+    <children>
+
+        <Label layoutX="15.0" layoutY="15.0" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="Employee Management" />
+
+        <AnchorPane layoutX="15.0" layoutY="55.0" prefHeight="230.0" prefWidth="1161.0" style="-fx-background-color: #f4f6f8; -fx-border-color: #dcdcdc;">
+            <children>
+
+                <Label layoutX="152.0" layoutY="24.0" text="Employee ID:" />
+                <TextField fx:id="employeeIdField" editable="false" layoutX="282.0" layoutY="20.0" prefWidth="200.0" promptText="Auto Generated" />
+
+                <Label layoutX="725.0" layoutY="24.0" text="Name:" />
+                <TextField fx:id="nameField" layoutX="795.0" layoutY="20.0" prefWidth="200.0" promptText="Employee Name" />
+
+                <Label layoutX="152.0" layoutY="69.0" text="Designation:" />
+                <ComboBox fx:id="designationCombo" layoutX="282.0" layoutY="65.0" onAction="#handleDesignationSelect" prefWidth="200.0" promptText="Select Designation" />
+
+                <Label layoutX="725.0" layoutY="69.0" text="Category:" />
+                <ComboBox fx:id="categoryCombo" layoutX="795.0" layoutY="65.0" onAction="#handleDesignationSelect" prefWidth="200.0" promptText="Select Category" />
+
+                <Label layoutX="152.0" layoutY="114.0" text="Basic Salary:" />
+                <TextField fx:id="basicSalaryField" editable="false" layoutX="282.0" layoutY="110.0" prefWidth="200.0" promptText="Auto Loaded" />
+
+                <Label layoutX="725.0" layoutY="114.0" text="Phone:" />
+                <TextField fx:id="phoneField" layoutX="795.0" layoutY="110.0" prefWidth="200.0" promptText="Phone Number" />
+
+                <Label layoutX="152.0" layoutY="159.0" text="Email:" />
+                <TextField fx:id="emailField" layoutX="282.0" layoutY="155.0" prefWidth="200.0" promptText="Email Address" />
+
+                <Label layoutX="725.0" layoutY="159.0" text="Address:" />
+                <TextField fx:id="addressField" layoutX="795.0" layoutY="155.0" prefWidth="200.0" promptText="Address" />
+
+                <Button layoutX="335.0" layoutY="191.0" mnemonicParsing="false" onAction="#handleAddEmployee" prefWidth="110.0" style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-weight: bold;" text="Add" />
+                <Button layoutX="455.0" layoutY="191.0" mnemonicParsing="false" onAction="#handleUpdateEmployee" prefWidth="110.0" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold;" text="Update" />
+                <Button layoutX="575.0" layoutY="191.0" mnemonicParsing="false" onAction="#handleDeleteEmployee" prefWidth="110.0" style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-weight: bold;" text="Delete" />
+                <Button layoutX="695.0" layoutY="191.0" mnemonicParsing="false" prefWidth="110.0" style="-fx-background-color: #95a5a6; -fx-text-fill: white; -fx-font-weight: bold;" text="Clear" />
+
+            </children>
+        </AnchorPane>
+
+        <Label layoutX="15.0" layoutY="305.0" text="Search:" />
+        <TextField fx:id="searchField" layoutX="60.0" layoutY="302.0" prefHeight="25.0" prefWidth="475.0" promptText="Search.................." />
+
+        <TableView fx:id="employeeTable" layoutX="15.0" layoutY="345.0" prefHeight="330.0" prefWidth="1161.0">
+            <columns>
+                <TableColumn fx:id="colId" prefWidth="101.0" text="ID" />
+                <TableColumn fx:id="colName" prefWidth="247.0" text="Name" />
+                <TableColumn fx:id="colDesignation" prefWidth="178.0" text="Designation" />
+                <TableColumn fx:id="colCategory" prefWidth="197.0" text="Category" />
+                <TableColumn fx:id="colSalary" prefWidth="237.0" text="Basic Salary" />
+                <TableColumn fx:id="colPhone" prefWidth="199.0" text="Phone" />
+            </columns>
+        </TableView>
+      <Button layoutX="1066.0" layoutY="16.0" mnemonicParsing="false" onAction="#Back" prefWidth="90.0" style="-fx-background-color: #f39c12; -fx-text-fill: white; -fx-font-weight: bold;" text="Back" />
+
+    </children>
+</AnchorPane>
