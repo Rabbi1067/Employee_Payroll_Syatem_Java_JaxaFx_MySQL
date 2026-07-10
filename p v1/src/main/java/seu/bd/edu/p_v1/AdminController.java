@@ -103,8 +103,16 @@ public class AdminController {
     }
 
     public void adminProfileEvent(ActionEvent actionEvent) {
+         showAlert("Profile page pore add kora hobe!");
     }
     public void logoutEvent(ActionEvent actionEvent) {
         HelloApplication.changeScene("home.fxml");
+    }
+     private void showAlert(String message) {
+        Alert alert = new Alert(Alert.AlertType.ERROR);
+        alert.setTitle("Error");
+        alert.setHeaderText(null);
+        alert.setContentText(message);
+        alert.showAndWait();
     }
 }
